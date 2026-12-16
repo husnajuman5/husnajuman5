@@ -1,157 +1,163 @@
-<p align="center">
-<img src="https://github.com/user-attachments/assets/c06a58ea-98b1-4e49-8888-4a83a8b3a188" width="100%">
+ <p align="center">
+  <img src="https://github.com/user-attachments/assets/c06a58ea-98b1-4e49-8888-4a83a8b3a188" width="100%">
 </p>
 
 <h1 align="center">Husna Juman</h1>
 
 <h3 align="center">
-Software Developer • AI Enthusiast • Full Stack Developer
+  Computer Science Student | Data Analytics | AI Enthusiast
 </h3>
 
 <p align="center">
-Building software that combines creativity, intelligence, and real-world impact.
+  Exploring technology, analyzing data, and building solutions to real-world problems.
 </p>
 
 <p align="center">
-🎓 B.Tech Computer Science Engineering (2023–2027)<br>
-🏛️ SRM Institute of Science and Technology (SRMIST)<br>
-📍 Chennai, India
-</p>
-
----
-
-# 👩‍💻 About Me
-
-Computer Science Engineering student passionate about building software solutions through Artificial Intelligence, Full Stack Development, and practical real-world projects.
-
-Focused on learning, creating, and turning ideas into meaningful applications.
-
-### Current Interests
-
-* Artificial Intelligence & Machine Learning
-* Full Stack Development
-* Software Engineering
-* Prompt Engineering
-* Human-Centered Technology
-
----
-
-# ⚡ Tech Stack
-
-### Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![Java](https://img.shields.io/badge/Java-F89820?style=for-the-badge)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge)
-
-### Development & Tools
-
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge)
-
-### AI & Data
-
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF9800?style=for-the-badge)
-![SQL](https://img.shields.io/badge/SQL-34A853?style=for-the-badge)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-8E44AD?style=for-the-badge)
-
----
-
-# 🚀 Featured Projects
-
-## 👨‍🦯 AI Navigation for Visually Impaired Individuals
-
-Accessibility-focused navigation assistant using object detection, OCR, and intelligent guidance.
-
----
-
-## ✨ AI Prompt Refiner
-
-Iterative prompt refinement workflow designed to improve generative AI outputs.
-
----
-
-## 🏥 Hospital Management System
-
-Database-driven healthcare platform for appointments and patient management.
-
----
-
-## 💱 Currency Converter
-
-Responsive utility for simple and efficient currency conversion.
-
----
-
-# 💼 Experience
-
-## Python Full Stack Developer Virtual Internship
-
-🏢 EduSkills Academy | Apr 2025 – Jun 2025
-
-Worked on Python-based full stack application development and gained practical exposure to development workflows.
-
----
-
-# 🏆 Certifications
-
-* SAP Certified – Back-End Developer – ABAP Cloud
-* NPTEL Elite – Introduction to Machine Learning
-* Programming in Java – NPTEL
-* Introduction to Database Systems – NPTEL
-* Python Full Stack Developer Virtual Internship
-
----
-
-# 🏅 Achievements
-
-* Pentathon 2.0 — Second Prize
-* TechKnow — Best Project (Fire Fighting Robot)
-* SharpAIthon 2025 — Round 2 Shortlisted
-
----
-
-# 🚧 Currently Exploring
-
-* AI Navigation System
-* Prompt Engineering Projects
-* Full Stack Development
-* Real-World Software Projects
-
----
-
-# 📈 GitHub Analytics
-
-<p align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=husnajuman5&show_icons=true"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=husnajuman5&layout=compact"/>
-
-</p>
-
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=husnajuman5"/>
+  🎓 B.Tech Computer Science Engineering (2023–2027)<br>
+  🏛️ SRM Institute of Science and Technology (SRMIST)<br>
+  📍 Chennai, India
 </p>
 
 ---
 
-# 📫 Connect With Me
+## 👩‍💻 About Me
 
-💼 LinkedIn
-[husna-juman](https://linkedin.com/in/husna-juman)
+I'm a final-year Computer Science Engineering student at SRMIST with an interest in data analytics, artificial intelligence, and technology-driven problem solving.
 
-💻 GitHub
-[husnajuman5](https://github.com/husnajuman5)
+I enjoy exploring new tools, working on practical projects, analyzing information, and learning how technology can solve real-world problems.
 
-📷 Instagram
-[@hu.sna_juman_](https://www.instagram.com/hu.sna_juman_/)
+### Areas of Interest
+
+- Data Analytics & Data Visualization
+- Artificial Intelligence & Machine Learning
+- SQL & Database Management
+- Software Testing & Quality Assurance
+- Business and Technology Solutions
+
+---
+
+## ⚡ Technical Skills
+
+**Programming & Query Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+**Data Analysis & Visualization**
+
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+
+**Web Development & Tools**
+
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+### 📊 Retail Sales Analysis
+
+[View Project on GitHub](https://github.com/husnajuman5/Retail-Sales-Analysis)
+
+Analyzed retail sales, profit, and discount patterns to understand business performance and identify useful insights.
+
+**Tools:** SQL, Python, Pandas, Matplotlib, Excel
+
+### 👨‍🦯 AI Navigation Assistant for Visually Impaired Individuals
+
+[View Project on GitHub](https://github.com/husnajuman5/AI-Powered-Navigation-Assistant-for-Visually-Impaired-Individuals)
+
+An AI-powered navigation assistance system that uses YOLOv5-based object detection and audio guidance to support visually impaired individuals.
+
+**Tools:** Python, YOLOv5, Computer Vision
+
+### 🏥 HealthSync Hospital
+
+[View Project on GitHub](https://github.com/husnajuman5/HealthSync-Hospital)
+
+A front-end hospital website prototype featuring doctor listings, appointment interfaces, patient portal pages, and healthcare services.
+
+**Tools:** HTML, CSS, JavaScript
+
+---
+
+## 💼 Experience
+
+### Python Full Stack Developer Virtual Internship
+
+**EduSkills Academy | April 2025 – June 2025**
+
+- Completed a 10-week AICTE EduSkills virtual internship.
+- Gained exposure to Python-based application development and web technologies.
+- Worked with Python, HTML, CSS, JavaScript, and MySQL through practical learning activities.
+
+### Associate Lead – Events Domain
+
+**Software Quality Assurance Community (SQAC) | May 2025 – December 2025**
+
+- Coordinated the planning and execution of college events.
+- Supported sponsor outreach and communication.
+- Managed event documentation and contributed to planning and website design.
+
+---
+
+## 🏆 Achievements
+
+- 🥈 Second Prize – Pentathon 2.0 Ideathon (AI Smart Inventory Management)
+- 🏆 Best Project – TechKnow 2023–24 (Fire Fighting Robot)
+- 🌟 Round 2 Shortlisted – SharpAIthon 2025
+- Participated in 5+ hackathons and ideathons.
+
+---
+
+## 📜 Certifications
+
+- SAP Certified – Back-End Developer (ABAP Cloud Beta)
+- NPTEL Elite – Introduction to Machine Learning
+- Programming in Java – NPTEL
+- Introduction to Database Systems – NPTEL
+- Python Full Stack Developer Virtual Internship – EduSkills Academy
+
+---
+
+## 🌱 Currently Learning
+
+- SQL and Python for Data Analytics
+- Data Visualization and Business Intelligence
+- Software Testing and Quality Assurance
+- Practical applications of Artificial Intelligence
+
+---
+
+## 📈 GitHub Analytics
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=husnajuman5&show_icons=true"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=husnajuman5&layout=compact"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=husnajuman5"/>
+</p>
+
+---
+
+## 📫 Connect With Me
+
+💼 **LinkedIn:** [Husna Juman](https://linkedin.com/in/husna-juman)
+
+💻 **GitHub:** [husnajuman5](https://github.com/husnajuman5)
+
+🌐 **Portfolio:** [Visit My Portfolio](https://husnajuman5.github.io/)
 
 ---
 
 <p align="center">
-Code • Learn • Build • Repeat
+  ✨ Learn • Explore • Create • Grow ✨
 </p>
