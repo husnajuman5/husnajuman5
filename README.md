@@ -1,5 +1,5 @@
  <p align="center">
-  <img src="https://github.com/user-attachments/assets/c06a58ea-98b1-4e49-8888-4a83a8b3a188" width="100%">
+  <img src="github-banner.webp" width="100%" alt="Husna Juman – Data Analytics and AI"/>
 </p>
 
 <h1 align="center">Husna Juman</h1>
@@ -9,7 +9,7 @@
 </h3>
 
 <p align="center">
-  Exploring technology, analyzing data, and building solutions to real-world problems.
+  Exploring data, building ideas, and creating real-world impact.
 </p>
 
 <p align="center">
@@ -22,9 +22,9 @@
 
 ## 👩‍💻 About Me
 
-I'm a final-year Computer Science Engineering student at SRMIST with an interest in data analytics, artificial intelligence, and technology-driven problem solving.
+I'm a final-year Computer Science Engineering student at SRMIST with an interest in Data Analytics, Artificial Intelligence, and technology-driven problem solving.
 
-I enjoy exploring new tools, working on practical projects, analyzing information, and learning how technology can solve real-world problems.
+I enjoy exploring new tools, working on practical projects, analyzing information, and discovering how technology can solve real-world problems.
 
 ### Areas of Interest
 
@@ -38,19 +38,19 @@ I enjoy exploring new tools, working on practical projects, analyzing informatio
 
 ## ⚡ Technical Skills
 
-**Programming & Query Languages**
+### Programming & Query Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-**Data Analysis & Visualization**
+### Data Analysis & Visualization
 
 ![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
 
-**Web Development & Tools**
+### Web Development & Tools
 
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -81,7 +81,7 @@ An AI-powered navigation assistance system that uses YOLOv5-based object detecti
 
 [View Project on GitHub](https://github.com/husnajuman5/HealthSync-Hospital)
 
-A front-end hospital website prototype featuring doctor listings, appointment interfaces, patient portal pages, and healthcare services.
+A front-end hospital website prototype featuring doctor listings, appointment booking interfaces, patient portal pages, and healthcare services.
 
 **Tools:** HTML, CSS, JavaScript
 
@@ -89,28 +89,34 @@ A front-end hospital website prototype featuring doctor listings, appointment in
 
 ## 💼 Experience
 
-### Python Full Stack Developer Virtual Internship
-
-**EduSkills Academy | April 2025 – June 2025**
-
-- Completed a 10-week AICTE EduSkills virtual internship.
-- Gained exposure to Python-based application development and web technologies.
-- Worked with Python, HTML, CSS, JavaScript, and MySQL through practical learning activities.
-
 ### Associate Lead – Events Domain
 
 **Software Quality Assurance Community (SQAC) | May 2025 – December 2025**
 
-- Coordinated the planning and execution of college events.
+- Coordinated the planning and execution of 2–3 college events.
 - Supported sponsor outreach and communication.
-- Managed event documentation and contributed to planning and website design.
+- Managed event documentation and contributed to event planning and website design.
+
+### Python Full Stack Developer Intern
+
+**EduSkills Academy | April 2025 – June 2025**
+
+- Completed a 10-week AICTE EduSkills virtual internship.
+- Gained exposure to Python-based full-stack development and web technologies.
+
+### Python Programming Intern
+
+**Retechnox Technologies LLP | June 2025**
+
+- Completed a five-day internship focused on Python programming fundamentals.
+- Practised programming concepts through guided exercises and practical sessions.
 
 ---
 
 ## 🏆 Achievements
 
-- 🥈 Second Prize – Pentathon 2.0 Ideathon (AI Smart Inventory Management)
-- 🏆 Best Project – TechKnow 2023–24 (Fire Fighting Robot)
+- 🥈 Second Prize – Pentathon 2.0 Ideathon
+- 🏆 Best Project – TechKnow (Fire Fighting Robot)
 - 🌟 Round 2 Shortlisted – SharpAIthon 2025
 - Participated in 5+ hackathons and ideathons.
 
@@ -131,19 +137,19 @@ A front-end hospital website prototype featuring doctor listings, appointment in
 - SQL and Python for Data Analytics
 - Data Visualization and Business Intelligence
 - Software Testing and Quality Assurance
-- Practical applications of Artificial Intelligence
+- Practical Applications of Artificial Intelligence
 
 ---
 
 ## 📈 GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=husnajuman5&show_icons=true"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=husnajuman5&layout=compact"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=husnajuman5&show_icons=true&theme=tokyonight"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=husnajuman5&layout=compact&theme=tokyonight"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=husnajuman5"/>
+  <img src="https://streak-stats.demolab.com?user=husnajuman5&theme=tokyonight"/>
 </p>
 
 ---
