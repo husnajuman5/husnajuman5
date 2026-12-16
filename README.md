@@ -1,5 +1,5 @@
- <p align="center">
-  <img src="github-banner.webp" width="100%" alt="Husna Juman – Data Analytics and AI"/>
+<p align="center">
+  <img src="./github-banner.webp" width="100%" alt="Husna Juman – Data Analytics and AI">
 </p>
 
 <h1 align="center">Husna Juman</h1>
