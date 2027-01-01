@@ -11,6 +11,8 @@ Turning data into clear findings, and building projects that solve real problems
 🎓 B.Tech Computer Science and Engineering (2023–2027), SRM Institute of Science and Technology (SRMIST)
 📍 Chennai, India
 
+Live site: https://husnajuman5.github.io/
+
 ---
 
 ## 🚀 Featured Projects
